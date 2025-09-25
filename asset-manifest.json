@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/inspire-me/static/css/main.df523b46.css",
+    "main.js": "/inspire-me/static/js/main.3bd8caf0.js",
+    "static/js/453.9a3ce61d.chunk.js": "/inspire-me/static/js/453.9a3ce61d.chunk.js",
+    "index.html": "/inspire-me/index.html",
+    "main.df523b46.css.map": "/inspire-me/static/css/main.df523b46.css.map",
+    "main.3bd8caf0.js.map": "/inspire-me/static/js/main.3bd8caf0.js.map",
+    "453.9a3ce61d.chunk.js.map": "/inspire-me/static/js/453.9a3ce61d.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.df523b46.css",
+    "static/js/main.3bd8caf0.js"
+  ]
+}
